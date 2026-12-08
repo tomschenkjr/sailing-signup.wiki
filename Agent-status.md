@@ -1,18 +1,19 @@
 # Agent status
 
-**Updated:** Dec 7, 11:26 PM (Chicago)
+**Updated:** Dec 7, 11:27 PM (Chicago)
 
-**Decision:** Building #70 from v0.11.0 - early access by tier.
+**Decision:** Status refresh after a build; the next run picks.
 
 _Written by the agent pipeline whenever anything below changes; the hourly checks themselves are in the Actions tab. Don't edit this page by hand: the next change overwrites it._
 
 ### Waiting on you
 - #94 Delivery webhooks to trace emails sent: approve the plan
-- PR #100 Unapproved plans no longer block later milestones: review (qa:passed)
+- #70 Early access to new sails by tier: answer the questions
+- #29 Unique Tidal playlist per sail date, synced to Spotify with TuneMyMusic: milestone move proposed
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: milestone move proposed
 
 ### Building
-- #70 Early access to new sails by tier
+_None_
 
 ### In review
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: PR #93 (draft)
