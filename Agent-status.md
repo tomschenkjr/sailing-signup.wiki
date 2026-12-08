@@ -1,8 +1,8 @@
 # Agent status
 
-**Updated:** Dec 7, 11:30 PM (Chicago)
+**Updated:** Dec 7, 11:35 PM (Chicago)
 
-**Decision:** Status refresh after a build; the next run picks.
+**Decision:** Waiting on review of PR #101.
 
 _Written by the agent pipeline whenever anything below changes; the hourly checks themselves are in the Actions tab. Don't edit this page by hand: the next change overwrites it._
 
