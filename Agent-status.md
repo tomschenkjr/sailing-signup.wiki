@@ -1,8 +1,8 @@
 # Agent status
 
-**Updated:** Dec 8, 4:19 PM (Chicago)
+**Updated:** Dec 8, 4:22 PM (Chicago)
 
-**Decision:** Building #74 from v0.11.0 - early access by tier.
+**Decision:** Status refresh after a build; the next run picks.
 
 _Written by the agent pipeline whenever anything below changes; the hourly checks themselves are in the Actions tab. Don't edit this page by hand: the next change overwrites it._
 
@@ -13,10 +13,11 @@ _Written by the agent pipeline whenever anything below changes; the hourly check
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: milestone move proposed
 
 ### Building
-- #74 Staged new-sail emails per tier window
+_None_
 
 ### In review
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: PR #93 (draft)
+- #74 Staged new-sail emails per tier window: PR #104
 
 ### Queued, in build order
 - #75 Web and MCP: show signup windows, defaults and Open to all (v0.11.0 - early access by tier)
