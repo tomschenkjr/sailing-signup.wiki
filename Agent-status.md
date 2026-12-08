@@ -1,8 +1,8 @@
 # Agent status
 
-**Updated:** Dec 8, 4:29 PM (Chicago)
+**Updated:** Dec 8, 4:32 PM (Chicago)
 
-**Decision:** Building #75 from v0.11.0 - early access by tier. Skipped: v0.8.1 - agent queue controls is waiting on your approval on #102.
+**Decision:** Status refresh after a build; the next run picks.
 
 _Written by the agent pipeline whenever anything below changes; the hourly checks themselves are in the Actions tab. Don't edit this page by hand: the next change overwrites it._
 
@@ -15,10 +15,11 @@ _Written by the agent pipeline whenever anything below changes; the hourly check
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: milestone move proposed
 
 ### Building
-- #75 Web and MCP: show signup windows, defaults and Open to all
+_None_
 
 ### In review
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: PR #93 (draft)
+- #75 Web and MCP: show signup windows, defaults and Open to all: PR #105
 
 ### Queued, in build order
 _None_
