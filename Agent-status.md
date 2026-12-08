@@ -1,16 +1,6 @@
 # Agent status
 
-> **Dry run.** Nothing was changed. A real run would have done:
-> - #29: add `state:needs-approval`
-> - #69: add `state:in-review`
-> - #70: add `state:queued`
-> - #73: add `state:queued`
-> - #74: add `state:queued`
-> - #75: add `state:queued`
-> - #94: add `state:needs-approval`
-> - #69: comment "<!-- agent:milestone-review from=v0.9.0 to=v0.10.0 --> @tomschenkjr Every open issue left in **v0.9.0 - hosted captain M…"
-
-**Updated:** Dec 7, 10:58 PM (Chicago)
+**Updated:** Dec 7, 11:25 PM (Chicago)
 
 **Decision:** v0.10.0 - sail playlists is waiting on your approval on #29.
 
@@ -19,6 +9,7 @@ _Written by the agent pipeline whenever anything below changes; the hourly check
 ### Waiting on you
 - #29 Unique Tidal playlist per sail date, synced to Spotify with TuneMyMusic: approve the plan
 - #94 Delivery webhooks to trace emails sent: approve the plan
+- PR #100 Unapproved plans no longer block later milestones: review (qa:passed)
 
 ### Building
 _None_
