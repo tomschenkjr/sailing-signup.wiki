@@ -1,6 +1,6 @@
 # Agent status
 
-**Updated:** Dec 9, 11:09 PM (Chicago)
+**Updated:** Dec 10, 1:06 AM (Chicago)
 
 **Decision:** Waiting on review of PR #105.
 
@@ -15,6 +15,7 @@ _Written by the agent pipeline whenever anything below changes; the hourly check
 - PR #106 test: cover is_captain, is_approved, update_guest, delete_bring_item: review (qa:passed)
 - #29 Unique Tidal playlist per sail date, synced to Spotify with TuneMyMusic: milestone move proposed
 - #69 Host the captain MCP server on AWS at sailing-mcp.tomschenkjr.net with captain sign-in: milestone move proposed
+- #94 Delivery webhooks to trace emails sent: milestone move proposed
 
 ### Building
 _None_
