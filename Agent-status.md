@@ -1,6 +1,6 @@
 # Agent status
 
-**Updated:** Dec 24, 8:51 PM (Chicago)
+**Updated:** Dec 25, 12:20 PM (Chicago)
 
 **Decision:** Waiting on review of PR #105.
 
@@ -9,7 +9,6 @@ _Written by the agent pipeline whenever anything below changes; the hourly check
 ### Waiting on you
 - #94 Delivery webhooks to trace emails sent: approve the plan
 - #102 Add a security engineer agent that turns GitHub security alerts into prioritised work: approve the plan
-- #107 Add secret passphrase to sign-up page: approve the plan
 - #70 Early access to new sails by tier: answer the questions
 - PR #105 Web and MCP: show signup windows, defaults and Open to all: review (qa:passed)
 - #29 Unique Tidal playlist per sail date, synced to Spotify with TuneMyMusic: milestone move proposed
@@ -25,7 +24,7 @@ _None_
 - #75 Web and MCP: show signup windows, defaults and Open to all: PR #105
 
 ### Queued, in build order
-_None_
+- #107 Add secret passphrase to sign-up page (v0.13.0 - sign-up passphrase)
 
 ### On hold
 - #29 Unique Tidal playlist per sail date, synced to Spotify with TuneMyMusic
